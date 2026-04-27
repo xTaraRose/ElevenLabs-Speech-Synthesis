@@ -305,7 +305,7 @@ dotnet run
 
 | Aspect | SAPI5 | Platform |
 |--------|-------|----------|
-| **Technology** | Legacy (1990s) | Modern (2024+) |
+| **Technology** | Legacy (1990s) | Modern (2026) |
 | **Status** | Being deprecated | Future-proof |
 | **Supported Apps** | Only SAPI5-aware apps | Any app (via plugins) |
 | **Configuration** | Per-application | Once, system-wide |
@@ -358,10 +358,13 @@ Issues and questions: [GitHub Issues](https://github.com/xTaraRose/Windows-SAPI-
 
 ## Roadmap
 
-- **Q2 2024**: Core service + Calibre plugin
-- **Q3 2024**: NVDA plugin + Windows.Media.SpeechSynthesis provider
-- **Q4 2024**: Installer + public beta release
-- **2025**: Community plugins, advanced features
+- **Q2 2026** (Current): REST API server + plugin implementations
+  - Phase 2: Service REST API endpoints & voice caching
+  - Phase 3: Calibre & NVDA plugin implementations
+- **Q3 2026**: Windows.Media.SpeechSynthesis provider + installer
+  - Phase 4: Installer creation & configuration wizard
+- **Q4 2026**: Testing, optimization, public beta release
+- **2027+**: Community plugins, advanced features, voice cloning support
 
 ---
 
