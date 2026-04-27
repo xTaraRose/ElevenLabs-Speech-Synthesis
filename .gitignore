@@ -1,0 +1,33 @@
+# .NET build
+bin/
+obj/
+*.dll
+*.exe
+*.o
+
+# Visual Studio
+.vs/
+*.csproj.user
+*.user
+
+# IDE
+.vscode/
+.idea/
+
+# NuGet
+packages/
+.nuget/
+
+# Claude Code
+.claude/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
